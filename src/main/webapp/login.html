@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in – UrbanSync</title>
+  <meta name="description" content="UrbanSync smart city digital twin and decision simulation platform.">
+  <meta name="theme-color" content="#050a18">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/poppins-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="stylesheet" href="assets/css/login.css">
+  <script src="assets/js/theme-init.js"></script>
+</head>
+<body class="auth-body">
+<canvas class="city-scene" data-city-scene aria-hidden="true"></canvas>
+<div class="scene-shade" aria-hidden="true"></div>
+<div class="auth">
+  <section class="auth-hero">
+    <a class="brand" href="login.html" tabindex="-1" aria-hidden="true"><span data-mark></span><span class="brand-text"><span class="brand-name">Urban<span>Sync</span></span><span class="brand-tag">Smart city. Smarter decisions.</span></span></a>
+    <div class="hero-copy">
+      <span class="hero-eyebrow"><i></i>Real-time city intelligence</span>
+      <h1>See the city <span class="grad">before you act.</span></h1>
+      <p>Monitor. Simulate. Respond. One operational picture of incidents, traffic, response units and citizen complaints, with what-if simulations to test a decision before it reaches the street.</p>
+      <ul class="hero-points">
+        <li><span class="hero-ico" data-icon="dashboard"></span>Live city overview from operational records</li>
+        <li><span class="hero-ico" data-icon="incident"></span>Incident, traffic and resource management</li>
+        <li><span class="hero-ico" data-icon="twin"></span>Digital twin and what-if simulations</li>
+        <li><span class="hero-ico" data-icon="complaint"></span>Resident complaints, tracked end to end</li>
+      </ul>
+    </div>
+    <dl class="hero-facts">
+      <div><dt>6</dt><dd>What-if scenario types</dd></div>
+      <div><dt>3</dt><dd>Role-based workspaces</dd></div>
+      <div><dt>Live</dt><dd>Database-backed metrics</dd></div>
+    </dl>
+  </section>
+  <div class="scene-chips" aria-hidden="true">
+    <span class="scene-chip c1"><b data-icon="traffic"></b><span><strong>Traffic monitoring</strong>Congestion by road</span></span>
+    <span class="scene-chip c2"><b data-icon="alert"></b><span><strong>Incident dispatch</strong>Priority queue</span></span>
+    <span class="scene-chip c3"><b data-icon="layers"></b><span><strong>Digital twin</strong>Zones, roads and units</span></span>
+  </div>
+
+  <main class="auth-panel" id="content">
+    <div class="auth-card">
+      <div class="card-brand"><a class="brand" href="login.html"><span data-mark></span><span class="brand-name">Urban<span>Sync</span></span></a></div>
+      <h2>Welcome back</h2>
+      <p class="lead">Sign in to continue to UrbanSync.</p>
+      <div class="notice" data-notice hidden role="status"></div>
+      <form novalidate data-login>
+        <div class="form-error" role="alert" hidden></div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <div class="input-wrap">
+            <span class="input-ico" data-icon="mail"></span>
+            <input class="input" id="email" name="email" type="email" autocomplete="username" required maxlength="190" aria-describedby="email-e" placeholder="you@example.com">
+          </div>
+          <span class="field-error" id="email-e"></span>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="input-wrap password-wrap">
+            <span class="input-ico" data-icon="lock"></span>
+            <input class="input" id="password" name="password" type="password" autocomplete="current-password" required maxlength="200" aria-describedby="password-e" placeholder="Enter your password">
+            <button type="button" class="password-toggle" data-toggle-password aria-label="Show password" aria-pressed="false"></button>
+          </div>
+          <span class="field-error" id="password-e"></span>
+        </div>
+        <div class="auth-row">
+          <label class="check"><input type="checkbox" name="remember" data-remember> Remember my email</label>
+          <a href="forgot-password.html">Forgot password?</a>
+        </div>
+        <button class="btn btn-primary btn-auth" type="submit">Sign in</button>
+      </form>
+      <p class="auth-note"><span data-icon="info"></span><span>Demo accounts are listed in <code>database/README.md</code>. Your password is never stored in this browser.</span></p>
+    </div>
+    <p class="auth-legal">UrbanSync &middot; Smart City Digital Twin &amp; Decision Simulation Platform</p>
+  </main>
+</div>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/auth-hero.js"></script>
+<script src="assets/js/login.js"></script>
+</body>
+</html>

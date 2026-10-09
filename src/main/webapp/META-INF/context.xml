@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Tomcat-specific context settings for UrbanSync.
+    The session cookie attributes (HttpOnly, SameSite=Lax, Secure in production) are
+    configured in code by AppLifecycleListener.
+    Sessions are not persisted across Tomcat restarts (users simply sign in again).
+-->
+<Context>
+    <Manager pathname="" />
+</Context>

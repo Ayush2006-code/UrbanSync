@@ -1,0 +1,43 @@
+package com.urbansync.security;
+
+/** Fine-grained operations protected on the server. See {@link AccessPolicy} for the role matrix. */
+public enum Permission {
+    DASHBOARD_VIEW,
+    PUBLIC_INFO_VIEW,
+
+    INCIDENT_VIEW,
+    INCIDENT_CREATE,
+    INCIDENT_EDIT,
+    INCIDENT_STATUS,
+    INCIDENT_PRIORITY,
+    INCIDENT_DELETE,
+
+    RESOURCE_VIEW,
+    RESOURCE_MANAGE,
+    RESOURCE_ASSIGN,
+
+    TRAFFIC_VIEW,
+    TRAFFIC_UPDATE,
+    ROAD_MANAGE,
+
+    COMPLAINT_SUBMIT,
+    COMPLAINT_VIEW_OWN,
+    COMPLAINT_VIEW_ALL,
+    COMPLAINT_REVIEW,
+    COMPLAINT_ESCALATE,
+
+    ALERT_VIEW_PUBLIC,
+    ALERT_VIEW_STAFF,
+    ALERT_MANAGE,
+
+    TWIN_VIEW,
+    SIMULATION_RUN,
+    SIMULATION_VIEW,
+
+    ACTIVITY_VIEW_ALL,
+    ACTIVITY_VIEW_OPERATIONAL,
+    REPORT_EXPORT,
+    USER_MANAGE,
+    SETTINGS_MANAGE,
+    PROFILE_MANAGE
+}

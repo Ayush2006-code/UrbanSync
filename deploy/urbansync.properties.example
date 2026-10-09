@@ -1,0 +1,7 @@
+﻿# Optional properties-file configuration. Point URBANSYNC_CONFIG_FILE at a copy of this
+# file stored OUTSIDE the project folder (it contains a password).
+URBANSYNC_DB_URL=jdbc:mysql://localhost:3306/urbansync
+URBANSYNC_DB_USER=urbansync_app
+URBANSYNC_DB_PASSWORD=CHANGE_ME_local_password
+URBANSYNC_ENV=development
+

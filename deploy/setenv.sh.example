@@ -1,0 +1,8 @@
+﻿#!/bin/sh
+# Copy to <TOMCAT>/bin/setenv.sh (chmod 750) and fill in your values.
+export URBANSYNC_DB_URL="jdbc:mysql://localhost:3306/urbansync"
+export URBANSYNC_DB_USER="urbansync_app"
+export URBANSYNC_DB_PASSWORD=CHANGE_ME_local_password
+export URBANSYNC_ENV="production"
+export URBANSYNC_BASE_URL="https://urbansync.example.org/urbansync"
+
