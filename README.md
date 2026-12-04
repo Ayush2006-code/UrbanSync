@@ -6,464 +6,604 @@
 
 **One city. One operational picture. Better-informed decisions.**
 
-An integrated Java web application for monitoring urban incidents, traffic,
-emergency resources and citizen complaints—with explainable simulations
-to evaluate potential decisions before acting.
+An integrated Java web application designed to bring essential city operations into one unified digital workspace. Monitor incidents, traffic, emergency resources and citizen complaints while exploring rule-based simulations to support better-informed urban decisions.
 
 <br>
 
-[![Java](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
-[![Jakarta Servlets](https://img.shields.io/badge/Jakarta-Servlets-007396?style=for-the-badge)](https://jakarta.ee/)
-[![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![Maven](https://img.shields.io/badge/Maven-Build-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)](https://maven.apache.org/)
-[![JUnit 5](https://img.shields.io/badge/Tests-JUnit%205-25A162?style=for-the-badge)](https://junit.org/junit5/)
+![Java](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Jakarta Servlet](https://img.shields.io/badge/Jakarta-Servlet%206.0-007396?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-3.10-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![JUnit](https://img.shields.io/badge/Testing-JUnit%205-25A162?style=for-the-badge)
+![Tomcat](https://img.shields.io/badge/Apache-Tomcat%2010.1-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black)
 
 <br>
 
-[Explore Features](#-platform-capabilities) ·
-[Architecture](#-architecture) ·
-[Quick Start](#-quick-start) ·
-[Testing](#-testing) ·
-[Documentation](#-documentation)
+[Platform Overview](#-project-overview) ·
+[Features](#-key-features) ·
+[Architecture](#-system-architecture) ·
+[Installation](#-installation--setup) ·
+[Testing](#-testing--quality-assurance) ·
+[Team](#-project-team)
 
 </div>
 
 ---
 
-## 🖥️ The Platform
+# 📌 Project Overview
 
-UrbanSync brings important city operations into one administrative workspace.
-City staff can review incidents, understand traffic conditions, coordinate
-response resources and track complaints. Planners can run rule-based
-what-if simulations to compare potential impacts before making decisions.
+UrbanSync is a Smart City Management System developed to simplify the monitoring and coordination of essential urban operations through a centralized web-based platform.
 
-Residents can report problems and follow their own complaints.
+Traditional city-management workflows can involve disconnected information, separate operational processes and limited visibility into city conditions.
+
+UrbanSync addresses this challenge by providing a unified platform where administrators, planners and residents can interact with different city-management services according to their roles.
+
+The application combines operational dashboards, incident management, traffic information, resource coordination, citizen complaint management, analytics, a schematic Digital Twin and rule-based scenario simulations.
+
+### 🎯 Project Vision
+
+To create a centralized digital environment that improves operational visibility, supports coordination and helps city planners explore possible decisions before taking action.
+
+### Main Goals
+
+- Centralize important city-management operations.
+- Improve visibility into incidents and operational conditions.
+- Support emergency-resource monitoring and coordination.
+- Provide a structured complaint-management experience for residents.
+- Enable planners to explore different operational scenarios.
+- Present useful city-level information through dashboards and analytics.
+
+---
+
+# 🖥️ Application Preview
 
 <div align="center">
 
-### City Operations Dashboard
+## City Operations Dashboard
 
-[![UrbanSync Dashboard](https://raw.githubusercontent.com/Ayush2006-code/UrbanSync/main/docs/screenshots/dashboard-dark.png)](https://github.com/Ayush2006-code/UrbanSync/blob/main/docs/screenshots/dashboard-dark.png)
+<img src="docs/screenshots/dashboard-dark.png" alt="UrbanSync City Operations Dashboard" width="95%">
 
-<sub>City overview · Health indicators · Operational alerts · Resource readiness</sub>
+<sub>Centralized city overview · Operational indicators · Alerts · Resource readiness</sub>
 
 </div>
 
-### Explore the interface
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🔐 Sign-in
-
-[![Sign-in screen](https://raw.githubusercontent.com/Ayush2006-code/UrbanSync/main/docs/screenshots/login.png)](https://github.com/Ayush2006-code/UrbanSync/blob/main/docs/screenshots/login.png)
-
-</td>
-<td width="50%" valign="top">
-
-#### 🌐 Digital Twin
-
-[![Digital Twin](https://raw.githubusercontent.com/Ayush2006-code/UrbanSync/main/docs/screenshots/digital-twin.png)](https://github.com/Ayush2006-code/UrbanSync/blob/main/docs/screenshots/digital-twin.png)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🧪 Simulation Results
-
-[![Simulation results](https://raw.githubusercontent.com/Ayush2006-code/UrbanSync/main/docs/screenshots/simulation.png)](https://github.com/Ayush2006-code/UrbanSync/blob/main/docs/screenshots/simulation.png)
-
-</td>
-<td width="50%" valign="top">
-
-#### 📱 Resident Experience
-
-[![Resident mobile view](https://raw.githubusercontent.com/Ayush2006-code/UrbanSync/main/docs/screenshots/resident-mobile.png)](https://github.com/Ayush2006-code/UrbanSync/blob/main/docs/screenshots/resident-mobile.png)
-
-</td>
-</tr>
-</table>
-
 ---
 
-## ✨ Platform Capabilities
+# ✨ Key Features
 
-<table>
-<tr>
-<td width="50%" valign="top">
+UrbanSync is organized around multiple functional modules.
 
-### 🏙️ City Overview
-- City Health Score with explained components
-- Zone health and operational indicators
-- Traffic and resource-readiness summaries
-- Critical alerts and recent activity
-- Historical trends and simulation summaries
+## 1. 📊 City Dashboard
 
-### 🚨 Incident Management
-- Create, edit, search and filter incidents
-- Controlled status transitions
-- Severity and urgency-based prioritisation
-- Incident history and administrative controls
-- PriorityQueue-based dispatch ordering
+The dashboard provides a centralized overview of important city operations.
 
-### 🚑 Resource Coordination
-- Ambulances, fire engines, police and utility units
-- Resource availability and maintenance states
-- Transactional assignment and release
-- Assignment validation and ranked suggestions
-- Readiness and utilisation indicators
+**Key capabilities:**
+- City-level operational overview.
+- Health and status indicators.
+- Incident and complaint summaries.
+- Resource-readiness information.
+- Operational alerts and activity visibility.
+- Quick access to major application modules.
 
-</td>
-<td width="50%" valign="top">
+## 2. 🚨 Incident Management
 
-### 🚦 Traffic Operations
-- Road capacity, volume and congestion
-- Shared traffic-level classification
-- Traffic updates and alerts
-- Road records and historical trends
+Supports the monitoring and management of urban incidents.
 
-### 🧑‍🤝‍🧑 Citizen Complaints
-- Resident complaint submission and tracking
-- Staff review and prioritisation
-- Resolution and escalation workflows
-- Resident ownership checks
+**Key capabilities:**
+- Incident records and status tracking.
+- Incident information and categorization.
+- Operational visibility for administrators and planners.
+- Support for incident-related workflows.
 
-### 🌐 Digital Twin
-- Interactive schematic city view
-- Zones, roads, incidents and resources
-- Traffic-coloured roads
-- Layers, filters and zone details
+## 3. 📝 Citizen Complaint Management
 
-### 🧪 Decision Simulation
-- Six scenario types
-- Before/after comparisons
-- Impact summaries and recommendations
-- Simulation history
-- Concurrent vulnerability sweeps
+Provides a resident-facing complaint workflow.
 
-</td>
-</tr>
-</table>
+**Key capabilities:**
+- Complaint submission.
+- Complaint information and status tracking.
+- Resident complaint history.
+- Administrative visibility into complaint records.
 
-### Additional capabilities
+## 4. 🚑 Emergency Resource Management
 
-- 🔔 Alerts and activity logging
-- 📄 CSV reports
-- 👥 User and profile management
-- ⚙️ Application settings
-- 🌓 Light and dark themes
-- 🔐 Authentication, authorisation and request protection
+Helps monitor and coordinate resources associated with city operations.
 
----
+**Key capabilities:**
+- Resource information management.
+- Resource availability and readiness visibility.
+- Resource coordination.
+- Operational monitoring.
 
-## 🧪 What-if Simulation Engine
+## 5. 🚦 Traffic Management
 
-UrbanSync includes six rule-based simulation scenarios.
+Provides a dedicated workspace for traffic-related information.
 
-| Scenario | Intended analysis |
+**Key capabilities:**
+- Traffic information management.
+- Traffic-condition visibility.
+- Support for traffic-related operational scenarios.
+- Planning-oriented traffic workflows.
+
+## 6. 🌐 Digital Twin
+
+UrbanSync includes a schematic Digital Twin representation of city information.
+
+**Key capabilities:**
+- Visual representation of city zones.
+- City-level status information.
+- Zone-oriented operational visibility.
+- Support for understanding connected city information.
+
+> Note: The current Digital Twin is a schematic representation, not a geographically accurate GIS-based city model.
+
+## 7. 🧠 Scenario Simulation Engine
+
+The simulation module allows planners to explore rule-based what-if scenarios.
+
+**Current scenarios include:**
+
+| Scenario | Purpose |
 |---|---|
-| Road Closure | Potential road and traffic impacts |
-| Heavy Rain | Potential disruption across affected zones |
-| Major Fire | Incident impact and response-resource needs |
-| Power Failure | Potential power-related disruption |
-| Water Shortage | Potential water-service impacts |
-| Major Accident | Incident and response-resource impacts |
+| Heavy Rain | Explore possible operational impacts of heavy rainfall. |
+| Major Accident | Explore incident-response scenarios. |
+| Major Fire | Explore emergency-response situations. |
+| Power Failure | Explore operational impacts of power disruption. |
+| Road Closure | Explore traffic-related changes. |
+| Water Shortage | Explore resource and service-related situations. |
 
-The simulation workflow compares the current snapshot with a simulated outcome
-and presents impact information, affected areas, assumptions and recommendations.
+The current simulation engine is deterministic and rule-based. It is designed for scenario exploration rather than calibrated real-world forecasting.
 
-```mermaid
-flowchart TD
-    A["Current City Snapshot"] --> B["Select Scenario"]
-    B --> C["Apply Scenario Rules"]
-    C --> D["Calculate Potential Impacts"]
-    D --> E["Compare Before and After"]
-    E --> F["Present Findings"]
-    F --> G["Recommendations and History"]
+## 8. 📈 Analytics & Reporting
+
+Provides visibility into city-level information and operational indicators.
+
+**Key capabilities:**
+- City health calculations.
+- Resource-readiness indicators.
+- Operational summaries.
+- Reports and activity information.
+- Decision-support information.
+
+---
+
+# 👥 Role-Based Access Control
+
+UrbanSync provides three primary user roles with different application experiences.
+
+| Role | Description | Main Responsibilities |
+|---|---|---|
+| Admin | Administrative user | User management, system administration and operational oversight. |
+| Planner | City planning user | City monitoring, traffic, resources and scenario simulations. |
+| Resident | Citizen-facing user | Complaint submission and personal complaint tracking. |
+
+### Role-Based Workflow
+
+```text
+                  URBANSYNC
+                      |
+             Authentication
+                      |
+             Role Identification
+                      |
+          +-----------+-----------+
+          |           |           |
+        ADMIN       PLANNER     RESIDENT
+          |           |           |
+      Management   Planning    Complaints
+      Operations   Simulations   Tracking
+          |           |           |
+          +-----------+-----------+
+                      |
+              Centralized Platform
 ```
 
-> **Model boundary:** Simulations are deterministic, rule-based estimates.
-> They are not calibrated forecasts and should not be interpreted as predictions
-> from live city sensors.
-
 ---
 
-## 🏗️ Architecture
+# 🏗️ System Architecture
 
-UrbanSync is a layered Java web application packaged as a single WAR.
+UrbanSync follows a layered Java web application architecture.
 
-```mermaid
-flowchart TB
-    U["Browser UI<br/>HTML · CSS · JavaScript"]
-    F["Servlet Filters<br/>Authentication · CSRF · Headers"]
-    S["Jakarta Servlets<br/>HTTP and JSON APIs"]
-    SV["Service Layer<br/>Business Rules and Workflows"]
-    A["Analytics and Simulation<br/>Health · Readiness · What-if"]
-    D["DAO Layer<br/>JDBC and Prepared Statements"]
-    T["Transaction Manager"]
-    P["HikariCP DataSource"]
-    M[("MySQL 8<br/>Relational Database")]
+The architecture separates browser interaction, request handling, business logic, database access and persistence.
 
-    U --> F
-    F --> S
-    S --> SV
-    SV --> A
-    SV --> D
-    A --> D
-    D --> T
-    T --> P
-    P --> M
+### Architecture Diagram
+
+```text
+                 USER / WEB BROWSER
+                         |
+                         |
+                  HTML / CSS / JS
+                         |
+                         |
+                 APACHE TOMCAT
+                         |
+                         |
+                JAKARTA SERVLETS
+                         |
+                         |
+                BUSINESS LOGIC
+                    SERVICES
+                         |
+                         |
+                   DAO LAYER
+                         |
+                         |
+                     JDBC
+                         |
+                         |
+                   MYSQL 8.0
+                         |
+                         |
+                  DATABASE TABLES
 ```
 
-### Technology stack
+### Architecture Components
 
-| Layer | Technologies |
+| Layer | Technology | Responsibility |
+|---|---|---|
+| Presentation | HTML, CSS, JavaScript | User interface and interaction. |
+| Web Layer | Jakarta Servlets 6.0 | HTTP request and response handling. |
+| Business Layer | Java | Application logic and workflows. |
+| Data Access | JDBC and DAO | Database operations and data access. |
+| Database | MySQL 8.0 | Persistent application data. |
+| Application Server | Apache Tomcat 10.1 | Web application deployment and execution. |
+
+### Design Approach
+
+- Modular Java application structure.
+- Separation of web, business and data-access responsibilities.
+- JDBC-based database connectivity.
+- DAO-based data-access organization.
+- Maven-based dependency and build management.
+
+---
+
+# 🛠️ Technology Stack
+
+| Technology | Version / Details | Purpose |
+|---|---|---|
+| Java | 21 | Backend application development. |
+| Jakarta Servlet | 6.0 | Server-side request processing. |
+| MySQL | 8.0 | Relational database management. |
+| JDBC | Java Database Connectivity | Database communication. |
+| HTML5 | — | Application structure. |
+| CSS3 | — | Styling and layouts. |
+| JavaScript | — | Client-side interaction. |
+| Apache Maven | 3.10.0 | Dependency management and build automation. |
+| Apache Tomcat | 10.1 | Servlet container and deployment. |
+| JUnit 5 | — | Automated testing. |
+
+---
+
+# 📂 Project Structure
+
+The repository is organized to keep application code, database resources, testing and documentation manageable.
+
+```text
+UrbanSync/
+│
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   └── Application Java Packages
+│   │   │
+│   │   ├── resources/
+│   │   │
+│   │   └── webapp/
+│   │       ├── WEB-INF/
+│   │       ├── CSS/
+│   │       ├── JavaScript/
+│   │       └── Application Web Resources
+│   │
+│   └── test/
+│       └── java/
+│           └── Automated Test Classes
+│
+├── database/
+│   ├── Database Setup Scripts
+│   ├── Schema Scripts
+│   ├── Seed Data
+│   └── README.md
+│
+├── docs/
+│   ├── screenshots/
+│   ├── review-rubric-mapping.md
+│   ├── team-guide.md
+│   ├── testing.md
+│   └── traceability-matrix.md
+│
+├── pom.xml
+├── .gitignore
+└── README.md
+```
+
+*Note: This is a high-level representation. Refer to the repository for the exact package names and complete directory structure.*
+
+---
+
+# ⚙️ Installation & Setup
+
+Follow these steps to configure UrbanSync on a local machine.
+
+## Prerequisites
+
+Install the following software before running the application.
+
+| Software | Required Version |
 |---|---|
-| Language | Java 21 |
-| Web layer | Jakarta Servlets |
-| Application server | Apache Tomcat 10.1 |
-| Database | MySQL 8 |
-| Persistence | JDBC, HikariCP |
-| Frontend | HTML, CSS, JavaScript |
-| Build and packaging | Maven, WAR |
-| Testing | JUnit 5 |
-| Security | BCrypt, sessions, CSRF protection, security headers |
+| Java JDK | 21 |
+| Apache Maven | 3.10.0 |
+| MySQL Server | 8.0 |
+| Apache Tomcat | 10.1 |
+| Git | Latest stable version |
+| Web Browser | Modern browser |
 
-### Core Java concepts in practice
+### Step 1: Clone the Repository
 
-- **Object-oriented programming:** domain models, service classes and layered responsibilities
-- **Interfaces and abstraction:** contracts between application components
-- **Collections and generics:** typed data structures and reusable operations
-- **PriorityQueue:** incident dispatch ordering
-- **Exceptions:** explicit handling of application and validation errors
-- **Concurrency:** bounded thread pool for simulation vulnerability sweeps
-- **JDBC and transactions:** database access and multi-step state changes
-
-See [`docs/java-concepts.md`](docs/java-concepts.md) for the project's concept-to-code mapping.
-
----
-
-## 🔐 Security and Data Integrity
-
-The application includes the following protections:
-
-- BCrypt password hashing
-- Session fixation protection
-- CSRF tokens
-- Content Security Policy and security headers
-- Role-based endpoint access checks
-- Resident ownership checks
-- Login-attempt throttling
-- Parameterised SQL statements
-- Transactional resource assignment and release
-- Generic error responses without exposing stack traces
-
-Security controls should be assessed alongside the application configuration
-and deployment environment; a feature list alone is not a security audit.
-
----
-
-## 🚀 Quick Start
-
-### Prerequisites
-
-Install and configure:
-
-- JDK 21
-- Maven 3.9+
-- MySQL 8.0.16+
-- Apache Tomcat 10.1
-
-See [`docs/deployment.md`](docs/deployment.md) for additional configuration details.
-
-### 1. Get the project
+Open a terminal and execute:
 
 ```bash
 git clone https://github.com/Ayush2006-code/UrbanSync.git
+```
+
+Navigate into the project directory:
+
+```bash
 cd UrbanSync
 ```
 
-### 2. Configure the database
+### Step 2: Verify Java and Maven
 
-Open Command Prompt and follow the instructions in:
+Check Java:
 
-- [`database/README.md`](database/README.md)
-- [`docs/deployment.md`](docs/deployment.md)
+```bash
+java -version
+```
 
-Review the SQL setup scripts and configure a local database password before
-initialising the database.
+Check Maven:
 
-**Never commit real passwords, private keys or local environment files.**
+```bash
+mvn -version
+```
 
-### 3. Build the application
+Ensure that Java 21 and Maven are correctly configured.
+
+### Step 3: Configure MySQL
+
+1. Start the MySQL server.
+2. Open the project's `database/README.md`.
+3. Follow the documented database creation and SQL script execution order.
+4. Configure the application's database connection using the configuration method documented in the project.
+5. Verify that the application can connect to the database.
+
+**Important:** Do not commit actual database passwords, private credentials or production connection details to GitHub.
+
+### Step 4: Build the Application
+
+From the project root directory, run:
 
 ```bash
 mvn clean package
 ```
 
-The WAR artifact is generated at:
+This command cleans previous build output, compiles the application, runs the configured tests and packages the application.
+
+The generated WAR file is:
 
 ```text
 target/urbansync.war
 ```
 
-The standard build runs the configured test suite.
+### Step 5: Deploy to Apache Tomcat
 
-### 4. Configure Tomcat
+1. Ensure Apache Tomcat 10.1 is installed and running.
+2. Copy the generated WAR file into Tomcat's `webapps` directory.
+3. Allow Tomcat to deploy the application.
+4. Open the application in your browser.
 
-Copy the appropriate example configuration from `deploy/` to the Tomcat
-configuration directory. Set the required local database connection properties
-using your own environment's values.
+Default local application address:
 
-Do not commit populated local configuration files.
+```text
+http://localhost:8080/urbansync/
+```
 
-### 5. Deploy and launch
+### Step 6: Sign In
 
-Copy `target/urbansync.war` into Tomcat's `webapps` directory and start Tomcat.
+Use the demo accounts and setup instructions documented in:
 
-Open:
+```text
+database/README.md
+```
 
-**http://localhost:8080/urbansync/**
-
-For troubleshooting, consult [`docs/deployment.md`](docs/deployment.md).
-
-### Demo Accounts
-
-Use these demonstration accounts when running the application in the configured
-local demo environment:
-
-| Role | Email | Password |
-|---|---|---|
-| Administrator | `admin@urbansync.local` | `UrbanSync#Demo2026` |
-| Planner | `planner@urbansync.local` | `UrbanSync#Demo2026` |
-| Resident | `resident@urbansync.local` | `UrbanSync#Demo2026` |
-| Resident (secondary) | `resident2@urbansync.local` | `UrbanSync#Demo2026` |
-
-**Important:** These are demonstration credentials, not production credentials.
-Use them only in the intended demo environment. Do not reuse this password for
-personal accounts or production systems. Demo-account availability may depend
-on the database seed/setup scripts and environment configuration. The repository
-does not currently provide a publicly hosted live instance; these credentials
-are for a locally configured instance.
+The project documentation describes the available Admin, Planner and Resident demo-account setup.
 
 ---
 
-## 🧪 Testing
+# 🧪 Testing & Quality Assurance
 
-### Unit and servlet/filter tests
+Testing is an important part of UrbanSync development.
+
+The project uses Maven and JUnit-based automated tests.
+
+### Verified Automated Test Results
+
+The following results were recorded during the local Maven test execution on 5 December 2026.
+
+| Metric | Result |
+|---|---:|
+| Test Classes | 28 |
+| Total Tests | 154 |
+| Failures | 0 |
+| Errors | 0 |
+| Skipped | 0 |
+| Build Status | SUCCESS |
+
+### Run Tests
+
+Execute:
 
 ```bash
 mvn clean test
 ```
 
-### MySQL integration tests
+### Build the WAR Package
+
+Execute:
 
 ```bash
-mvn clean verify -Pintegration
+mvn clean package
 ```
 
-Read [`docs/testing.md`](docs/testing.md) before running integration tests.
-Configure a dedicated test database and verify the safeguards before execution.
+### Test Coverage Documentation
 
-### Concurrency demonstration
+For additional testing information, refer to:
 
-```bash
-java -cp target/classes com.urbansync.simulation.ConcurrencyDemo
-```
+- `docs/testing.md`
+- `docs/traceability-matrix.md`
 
-### Review 1 verification snapshot
-
-The following results were verified during the Review 1 preparation process:
-
-| Check | Verified result |
-|---|---:|
-| Java source files | 127 |
-| Servlet annotations | 13 |
-| Tables in the schema file | 17 |
-| Foreign-key declarations | 29 |
-| Simulation scenario classes | 6 |
-| Unit tests executed in the reported Maven run | 154 |
-| Failures / errors in that run | 0 / 0 |
-| Build status | `BUILD SUCCESS` |
-
-These are source/build verification results, not a claim that every integration
-test has been executed or that every possible application workflow is defect-free.
+> The results above represent the recorded automated test execution. They should not be interpreted as proof that every possible manual workflow, security scenario or production integration has been tested.
 
 ---
 
-## 📁 Project Structure
+# 🔐 Security & Access Considerations
 
-```text
-UrbanSync/
-├── pom.xml
-├── Dockerfile
-├── .env.example
-├── database/
-│   ├── SQL setup and migration scripts
-│   └── README.md
-├── deploy/
-│   └── Tomcat configuration templates
-├── docs/
-│   ├── requirements.md
-│   ├── architecture.md
-│   ├── java-concepts.md
-│   ├── testing.md
-│   ├── deployment.md
-│   ├── review-rubric-mapping.md
-│   └── team-guide.md
-├── .github/
-│   └── workflows/
-│       └── build.yml
-└── src/
-    ├── main/
-    │   ├── java/com/urbansync/
-    │   └── webapp/
-    └── test/
-        └── java/
-```
+UrbanSync includes role-based application access and server-side authentication workflows.
+
+The project also uses a relational database for persistent application information.
+
+Important implementation considerations:
+
+- Role-based access for Admin, Planner and Resident.
+- Server-side request handling through Jakarta Servlets.
+- Database access through JDBC and DAO components.
+- Application session management.
+- Separation of database credentials from publicly shared source code.
+
+The application has undergone development-level code review. It has not undergone a formal independent penetration test.
 
 ---
 
-## 📚 Documentation
+# 🚀 Future Enhancements
 
-| Document | Purpose |
+UrbanSync provides a foundation for additional smart-city capabilities.
+
+Potential future improvements include:
+
+### 1. Real-Time Data Integration
+- Integration with live traffic feeds.
+- IoT-based sensor information.
+- Real-time emergency updates.
+
+### 2. Advanced Digital Twin
+- Geo-accurate city mapping.
+- Interactive map layers.
+- Live operational data visualization.
+
+### 3. Intelligent Simulation
+- Data-driven scenario models.
+- Predictive analytics.
+- Simulation calibration using real-world datasets.
+
+### 4. Communication Integration
+- Email notifications.
+- SMS alerts.
+- Real-time operational notifications.
+
+### 5. Advanced Analytics
+- Historical trend analysis.
+- Resource-demand forecasting.
+- More comprehensive city-performance indicators.
+
+---
+
+# ⚠️ Current Scope & Limitations
+
+To maintain transparency, the following limitations apply to the current implementation:
+
+| Area | Current Implementation |
 |---|---|
-| [Requirements](docs/requirements.md) | Problem statement, users and requirements |
-| [Architecture](docs/architecture.md) | Layers, request flow, security and concurrency |
-| [Core Java Concepts](docs/java-concepts.md) | Mapping of Java concepts to implementation |
-| [Testing Guide](docs/testing.md) | Test inventory and execution instructions |
-| [Deployment Guide](docs/deployment.md) | Setup, Tomcat configuration and troubleshooting |
-| [Review Rubric Mapping](docs/review-rubric-mapping.md) | Evaluation criteria and supporting evidence |
-| [Team Guide](docs/team-guide.md) | Module ownership and development workflow |
-| [Database Guide](database/README.md) | SQL scripts, schema and account setup |
+| Digital Twin | Schematic representation; not geo-accurate. |
+| Traffic Information | Manually entered or seeded data; not live sensor data. |
+| Simulations | Deterministic, rule-based scenarios; not calibrated forecasts. |
+| Notifications | Direct email/SMS delivery is not integrated. |
+| Login Throttling | In-memory implementation; resets after Tomcat restart. |
+| Session Management | Sessions are not shared across multiple Tomcat instances. |
+| Security Testing | Development-level code review; no formal penetration test. |
+
+These limitations also define possible areas for future development.
 
 ---
 
-## ⚠️ Known Limitations
+# 📚 Documentation
 
-- No direct email/SMS delivery; password-reset handling depends on the configured environment.
-- The Digital Twin is a schematic representation, not a geographically accurate map.
-- Traffic data is entered by staff or seeded; it is not streamed from physical sensors.
-- Simulations are deterministic, rule-based estimates rather than calibrated forecasts.
-- Login throttling is in memory and resets when Tomcat restarts.
-- Sessions are not shared across multiple Tomcat instances.
+Additional project documentation is available in the repository.
 
-These boundaries are documented so that the application's capabilities are
-presented accurately.
+| Document | Description |
+|---|---|
+| `database/README.md` | Database setup and demo-account documentation. |
+| `docs/testing.md` | Automated testing and test execution details. |
+| `docs/team-guide.md` | Team information and project responsibilities. |
+| `docs/traceability-matrix.md` | Requirement-to-feature traceability. |
+| `docs/review-rubric-mapping.md` | Project mapping against the review rubric. |
 
 ---
+
+# 👨‍💻 Project Team
+
+UrbanSync was developed as an academic project by a four-member team.
+
+| Team Member | Admission Number | Role |
+|---|---|---|
+| Ayush Kumar | 25SCSE1180583 | Project Lead & Sole Primary Developer |
+| Ayush Kumar Vats | 25SCSE1180596 | Team Member |
+| Sahil Kumar | 25SCSE1410251 | Team Member |
+| Adarsh Kumar Srivastava | 25SCSE1410421 | Team Member |
+
+**Development Contribution:** The software development and implementation were independently carried out by Ayush Kumar. The other team members are listed as project team members; their listing does not imply software-development contributions.
+
+---
+
+# 📌 Project Information
+
+| Attribute | Details |
+|---|---|
+| Project Name | UrbanSync |
+| Project Category | Java Web-Based Application |
+| Domain | Smart City Management |
+| Backend | Java |
+| Web Technology | Jakarta Servlets |
+| Database | MySQL |
+| Application Server | Apache Tomcat |
+| Build System | Maven |
+| Repository | GitHub |
+
+---
+
+# 🔗 Repository
+
 <div align="center">
 
-### UrbanSync
+### Explore the UrbanSync Source Code
 
-**Understand the city. Explore the options. Make informed decisions.**
+[![GitHub Repository](https://img.shields.io/badge/GitHub-UrbanSync-181717?style=for-the-badge&logo=github)](https://github.com/Ayush2006-code/UrbanSync)
 
-Built with Java · Jakarta Servlets · MySQL · Maven
+**Repository:**  
+https://github.com/Ayush2006-code/UrbanSync
 
-[Repository](https://github.com/Ayush2006-code/UrbanSync) ·
-[Documentation](docs/architecture.md) ·
-[Testing Guide](docs/testing.md)
+</div>
+
+---
+
+<div align="center">
+
+# 🌆 UrbanSync
+
+### Building a more connected and coordinated urban environment.
+
+**One city. One operational picture. Better-informed decisions.**
+
+<br>
+
+Developed with Java · Jakarta Servlets · MySQL
 
 </div>
