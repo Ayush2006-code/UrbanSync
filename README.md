@@ -58,6 +58,53 @@ To create a centralized digital environment that improves operational visibility
 # 🖥️ Application Preview
 
 <div align="center">
+---
+
+# 📸 Application Screenshots
+
+Explore the different interfaces and functional areas of UrbanSync.
+
+<div align="center">
+
+### 🔐 Login Interface
+
+<img src="docs/screenshots/login.png" width="90%" alt="UrbanSync Login">
+
+<sub>Secure entry point for role-based application access.</sub>
+
+<br><br>
+
+### 📊 City Operations Dashboard
+
+<img src="docs/screenshots/dashboard-dark.png" width="90%" alt="UrbanSync Dashboard">
+
+<sub>Centralized city overview, operational indicators and resource readiness.</sub>
+
+<br><br>
+
+### 🌐 Digital Twin
+
+<img src="docs/screenshots/digital-twin.png" width="90%" alt="UrbanSync Digital Twin">
+
+<sub>Schematic city visualization and zone-level operational information.</sub>
+
+<br><br>
+
+### 🧠 Scenario Simulation
+
+<img src="docs/screenshots/simulation.png" width="90%" alt="UrbanSync Simulation">
+
+<sub>Rule-based scenario exploration for urban operational planning.</sub>
+
+<br><br>
+
+### 📱 Resident Mobile Interface
+
+<img src="docs/screenshots/resident-mobile.png" width="70%" alt="UrbanSync Resident Mobile Interface">
+
+<sub>Resident-facing interface for citizen services and complaint workflows.</sub>
+
+</div>
 
 ## City Operations Dashboard
 
