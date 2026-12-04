@@ -1,43 +1,317 @@
-# Team guide
+# \# UrbanSync – Team Guide and Contribution Record
 
-This guide lets several people work on UrbanSync in parallel without conflicting changes. Fill in the ownership table with your real team; it is intentionally left blank.
+#
 
-## Suggested module ownership
+# \## 1. Project Information
 
-Modules are vertical slices: each one has its own DAO, service, servlet and page script, so owners rarely edit the same files.
+#
 
-| Module | Backend files | Frontend files | Owner |
-|---|---|---|---|
-| Authentication, users, profile, settings | `AuthService`, `UserService`, `SettingsService`, `AuthServlet`, `ProfileServlet`, `AdminServlet`, `security/*` | `login.js`, `password-reset.js`, `profile.js`, `users.js`, `settings.js` | |
-| Incidents and prioritisation | `IncidentDao`, `IncidentService`, `IncidentTriage`, `IncidentRules`, `IncidentServlet` | `incidents.js` | |
-| Resources | `ResourceDao`, `ResourceService`, `AssignmentRules`, `ReadinessCalculator`, `ResourceServlet` | `resources.js` | |
-| Traffic | `RoadDao`, `TrafficService`, `TrafficServlet`, `TrafficLevel` | `traffic.js` | |
-| Complaints and residents | `ComplaintDao`, `ComplaintService`, `ComplaintServlet` | `complaints.js`, `resident-*.js` | |
-| Dashboard, twin, alerts, activity, reports | `DashboardService`, `DigitalTwinService`, `AlertService`, `ActivityService`, `ReportService`, related servlets | `dashboard.js`, `twin.js`, `alerts.js`, `activity.js`, `reports.js` | |
-| Simulation engine | `simulation/*`, `SimulationService`, `SimulationServlet` | `simulations.js` | |
-| Database and documentation | `database/*`, `docs/*` | | |
+# | Particular | Details |
 
-Shared files (`core.js`, `shell.js`, `app.css`, `ApiServlet`, `AccessPolicy`, `AppContext`, `01_schema.sql`) should be changed through small, reviewed pull requests so that everyone sees the change.
+# |---|---|
 
-## How to add a feature (checklist)
+# | Project Name | UrbanSync – Smart City Management System |
 
-1. **Schema**: add columns/tables in `01_schema.sql` (and seed rows in `03_seed_data.sql`); update `05_verification.sql`.
-2. **Model/DAO**: map the new fields; use `Jdbc` helpers and parameters only.
-3. **Permission**: add a `Permission` and grant it in `AccessPolicy` (the class refuses to load if a permission has no rule).
-4. **Service**: `AccessPolicy.require(...)`, validate with `Input`, write inside `tx.inTransaction`, record `activity.record(...)`.
-5. **Servlet**: add the route in the module's servlet; keep it to "parse → call service → write JSON".
-6. **Wire**: construct new services in `AppContext`.
-7. **Frontend**: use `US.get/post`, `US.field`, `US.submit`, `US.table`; no inline scripts (CSP).
-8. **Tests**: a unit test for rules; extend an `*IT` test if SQL changed.
+# | Project Type | Java Web Application |
 
-## Git workflow
+# | Team Size | 4 Members |
 
-- `main` is always buildable. Work on branches named `feature/<module>-<topic>` or `fix/<topic>`.
-- Open a pull request; the GitHub Actions workflow (`.github/workflows/build.yml`) compiles, runs all unit tests and packages the WAR.
-- At least one teammate reviews each pull request. Do not merge with failing checks.
-- Commit messages: imperative and specific ("Add priority change to incident detail").
-- Never commit `setenv.bat`, `.env` or any real password (`.gitignore` already excludes them).
+# | Programming Language | Java |
 
-## Recording contributions
+# | Backend | Jakarta Servlets, JDBC |
 
-For the teamwork review, keep evidence that comes from your real history: pull requests, review comments, issue assignments and `git shortlog -sn`. Do not create placeholder commits or invented attributions.
+# | Database | MySQL |
+
+# | Frontend | HTML, CSS, JavaScript |
+
+# | Build Tool | Maven |
+
+#
+
+# \## 2. Team Members
+
+#
+
+# | S. No. | Team Member Name | Admission Number | Designation |
+
+# |---|---|---|---|
+
+# | 1 | Ayush Kumar | 25SCSE1180583 | Project Lead |
+
+# | 2 | Ayush Kumar Vats | 25SCSE1180596 | Team Member |
+
+# | 3 | Sahil Kumar | 25SCSE1410251 | Team Member |
+
+# | 4 | Adarsh Kumar Srivastava | 25SCSE1410421 | Team Member |
+
+#
+
+# \## 3. Project Development and Contribution
+
+#
+
+# UrbanSync was independently developed and integrated by the Project Lead.
+
+#
+
+# \### Primary Development Contribution
+
+#
+
+# \*\*Ayush Kumar – Project Lead and Sole Primary Developer\*\*
+
+#
+
+# Primary responsibilities:
+
+#
+
+# \- Overall project planning and architecture.
+
+# \- Java backend development.
+
+# \- Frontend development and integration.
+
+# \- Database design and JDBC integration.
+
+# \- Authentication and authorization implementation.
+
+# \- Incident and resource management modules.
+
+# \- Traffic and complaint management modules.
+
+# \- Digital Twin and simulation engine.
+
+# \- Analytics and reporting functionality.
+
+# \- Application integration and debugging.
+
+# \- Automated testing and bug fixing.
+
+# \- Maven build and WAR packaging.
+
+# \- GitHub repository management.
+
+#
+
+# The Project Lead handled the primary implementation and technical integration of the application.
+
+#
+
+# \### Other Team Members
+
+#
+
+# The following responsibilities are proposed for Review 2 participation. They should be marked completed only after the respective member performs the activity.
+
+#
+
+# | Team Member | Review 2 Responsibility | Contribution Status |
+
+# |---|---|---|
+
+# | Ayush Kumar Vats | Project documentation review and requirements explanation | To be confirmed |
+
+# | Sahil Kumar | Application demonstration and module explanation | To be confirmed |
+
+# | Adarsh Kumar Srivastava | Testing documentation review and viva preparation | To be confirmed |
+
+#
+
+# These responsibilities represent Review 2 participation, not historical claims of software development.
+
+#
+
+# \## 4. Module Ownership Reference
+
+#
+
+# The following table identifies the technical ownership of the implemented modules.
+
+#
+
+# | Module | Primary Development Owner |
+
+# |---|---|
+
+# | Authentication and Security | Ayush Kumar |
+
+# | User Management | Ayush Kumar |
+
+# | Incident Management | Ayush Kumar |
+
+# | Resource Management | Ayush Kumar |
+
+# | Traffic Management | Ayush Kumar |
+
+# | Complaint Management | Ayush Kumar |
+
+# | Dashboard | Ayush Kumar |
+
+# | Digital Twin | Ayush Kumar |
+
+# | Simulation Engine | Ayush Kumar |
+
+# | Analytics and Reports | Ayush Kumar |
+
+# | Database Integration | Ayush Kumar |
+
+# | Application Integration | Ayush Kumar |
+
+#
+
+# \## 5. GitHub Contribution Evidence
+
+#
+
+# The Git history contains the following commit identities:
+
+#
+
+# | Contributor Identity | Commits |
+
+# |---|---:|
+
+# | Ayush2006-code | 3 |
+
+# | Ayush | 1 |
+
+# | Total | 4 |
+
+#
+
+# Both identities use the same Git email address. Therefore, the commit identities alone do not establish contributions by two different individuals.
+
+#
+
+# The Git history is maintained as supporting project-development evidence.
+
+#
+
+# Repository:
+
+#
+
+# https://github.com/Ayush2006-code/UrbanSync
+
+#
+
+# \## 6. Development Workflow
+
+#
+
+# The project follows a structured development workflow:
+
+#
+
+# 1\. Requirement identification.
+
+# 2\. Application architecture planning.
+
+# 3\. Database schema design.
+
+# 4\. Backend implementation.
+
+# 5\. Frontend implementation.
+
+# 6\. Module integration.
+
+# 7\. Automated testing.
+
+# 8\. Bug fixing and verification.
+
+# 9\. Application packaging.
+
+# 10\. GitHub repository maintenance.
+
+#
+
+# \## 7. Git Workflow
+
+#
+
+# The project uses Git for version control.
+
+#
+
+# Recommended development practices:
+
+#
+
+# \- Maintain a buildable main branch.
+
+# \- Use meaningful commit messages.
+
+# \- Use feature branches for changes.
+
+# \- Review code before merging.
+
+# \- Run automated tests before final integration.
+
+# \- Never commit actual passwords or environment secrets.
+
+#
+
+# \## 8. Review 2 Team Participation
+
+#
+
+# The team will participate in the Review 2 evaluation through:
+
+#
+
+# \- Project introduction and problem statement.
+
+# \- Application architecture explanation.
+
+# \- Module-wise application demonstration.
+
+# \- Testing methodology and results explanation.
+
+# \- Core Java concepts discussion.
+
+# \- Database and JDBC explanation.
+
+# \- Innovation and application limitations.
+
+# \- Faculty questions and viva preparation.
+
+#
+
+# Actual participation should be recorded after completion.
+
+#
+
+# \## 9. Conclusion
+
+#
+
+# UrbanSync is a Java-based Smart City Management System developed through independent primary technical implementation by the Project Lead.
+
+#
+
+# The project integrates multiple functional modules, database operations, application security, analytics and simulation capabilities.
+
+#
+
+# All four registered team members are documented for academic identification and Review 2 participation.
+
+#
+
+# This document maintains transparency between actual software development contributions and planned team evaluation responsibilities.
+
+#
+
+# \---
+
+#
+
+# \*\*Project:\*\* UrbanSync – Smart City Management System
+
+#
+
+# \*\*Documentation:\*\* Team Guide and Contribution Record
+
+#
+
+# \*\*Review:\*\* Review 2
