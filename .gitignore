@@ -1,0 +1,63 @@
+﻿# Maven build output
+target/
+out/
+*.class
+*.war
+*.jar
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+*.local.properties
+urbansync.properties
+setenv.bat
+setenv.sh
+
+# Local SQL files and database backups
+*.local.sql
+*.sql.gz
+dump*.sql
+*.bak
+
+# Cryptographic keys and certificates
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# IDE and operating system
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+nbproject/
+nbactions.xml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude and local coding-tool settings
+.claude/
+.codex/
+.copilot/
+.bob/
+
+# Logs and temporary files
+*.log
+logs/
+hs_err_pid*
+*.tmp
+*.swp
+*~
+
+# Archives
+*.zip
+
+# Local backups and accidental files
+backup_null_sort_fix/
+*-backup/
+powershell

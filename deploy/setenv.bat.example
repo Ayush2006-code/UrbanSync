@@ -1,0 +1,9 @@
+﻿@echo off
+rem Copy this file to <TOMCAT>\bin\setenv.bat and fill in your values.
+rem Tomcat's startup.bat runs it automatically, so the variables reach the JVM
+rem no matter which terminal you start Tomcat from.
+set "URBANSYNC_DB_URL=jdbc:mysql://localhost:3306/urbansync"
+set "URBANSYNC_DB_USER=urbansync_app"
+set "URBANSYNC_DB_PASSWORD=CHANGE_ME_local_password"
+set "URBANSYNC_ENV=development"
+
